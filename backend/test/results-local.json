@@ -1,0 +1,547 @@
+{
+  "pass": 102,
+  "fail": 0,
+  "skip": 6,
+  "results": [
+    {
+      "name": "GET /health",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "OPTIONS preflight",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "unknown action -> 404 {error}",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "validation error -> 400 {error}",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "register doctor",
+      "status": "PASS",
+      "extra": "{\"token\":\"8232339afc2b4e827ce663128a37e8f7a21cf0f2b845a6178cce0868568a9348\",\"user\":{\"id\":1,\"name\":\"د. أسماء علي\",\"email\""
+    },
+    {
+      "name": "register duplicate email -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "register bad email -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "register patient",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "register second patient",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "login wrong password -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "login ok (new token)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "getMe valid",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "getMe bad token -> null user",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "getMe empty token -> null user",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "logout ok",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "getMe after logout -> null",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listDirectory patient sees doctor",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listDirectory bad token -> auth error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listDirectMessages empty",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "sendDirectMessage patient->doctor",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "sendDirectMessage doctor->patient2",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "sendDirectMessage same role -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listDirectMessages mine flag + shape",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "startCall ringing + callOut shape",
+      "status": "PASS",
+      "extra": "{\"call\":{\"id\":1,\"kind\":\"video\",\"status\":\"ringing\",\"peerId\":1,\"peerName\":\"د. أسماء علي\",\"isCaller\":true,\"sessionId\":null,\"created_at\":\"2026-11-26T15:32:08.406Z\"}"
+    },
+    {
+      "name": "startCall same role -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "getIncomingCall doctor sees ringing",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "getIncomingCall patient sees none",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "sendSignal offer",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "pollSignals doctor sees offer, excludes own",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "pollSignals caller sees none of own",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "answerCall by caller -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "answerCall by callee",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "getCallState active",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "getCallState stranger -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "sendSignal answer",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "pollSignals caller sees answer",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "endCall",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "getCallState ended",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "sendSignal on ended call -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "logMood patient",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "logMood same day updates",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listMyMood one entry mood 5 (upsert)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "logMood doctor -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listPatientMoods doctor sees patient mood",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listPatientMoods patient -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "addJournalEntry",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listJournal shape",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "deleteJournalEntry other user -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "deleteJournalEntry owner",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listJournal empty after delete",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "bookSession bad token -> auth error (B3)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "bookSession omitted token -> 400 validation error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "bookSession price forced to 0 (quirk preserved)",
+      "status": "PASS",
+      "extra": "{\"id\":1,\"audience\":\"adult\",\"kind\":\"video\",\"date\":\"2026-11-28\",\"time\":\"19:00\",\"durationMin\":45,\"priceEgp\":0,\"status\":\"upcoming\",\"paid\":false,\"paymentClaimed\":fal"
+    },
+    {
+      "name": "listSessions bad token -> auth error (B3)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listSessions patient sees own",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listSessions other patient sees none (B3 scoping)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listSessions doctor sees all",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "createSessionReminder created=true",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "createSessionReminder once-only",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "createSessionReminder missing session -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "addSlot patient -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "addSlot doctor",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listSlots shape + price",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "bookSlot creates session at slot price 400",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "bookSlot already booked -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "deleteSlot booked -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "deleteSlot unbooked ok",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "addSessionNote patient -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "addSessionNote doctor",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listSessionNotes shape",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "addRating patient",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "addRating duplicate session -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listRatings shape + sessionLabel",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listNotifications doctor has notifications",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "markNotificationsRead",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listNotifications all read after mark",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "setSessionPrice patient -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "setSessionPrice doctor",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "claimSessionPayment doctor -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "claimSessionPayment patient",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "claimSessionPayment twice -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "confirmSessionPayment patient -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "confirmSessionPayment doctor",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "confirmSessionPayment twice -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listPayments negative amount quirk (-350)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "getDoctorStats totals (money 350 via |amount|, sessions counted)",
+      "status": "PASS",
+      "extra": "{\"totalMoneyEgp\":350,\"totalSessions\":2,\"doneSessions\":0,\"cancelledSessions\":0,\"upcomingSessions\":2,\"patientsCount\":2}"
+    },
+    {
+      "name": "getDoctorStats patient -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "setSessionStatus bad token -> auth error (B3)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "setSessionStatus other patient -> Arabic error (B3)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "setSessionStatus owner patient ok",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listSessions slot session now done",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "submitAssessment bad token -> auth error (B3)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "submitAssessment AI feedback (Arabic, shape)",
+      "status": "SKIP",
+      "extra": "Workers AI unavailable in local dev: Binding AI needs to be run remotely"
+    },
+    {
+      "name": "listAssessments bad token -> auth error (B3)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listAssessments patient sees own only (B3)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listAssessments doctor sees all (B3)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "analyzeImage vision fields + blob URL",
+      "status": "SKIP",
+      "extra": "Workers AI unavailable in local dev: Binding AI needs to be run remotely"
+    },
+    {
+      "name": "GET /blobs/:key serves the PNG",
+      "status": "SKIP",
+      "extra": "depends on analyzeImage"
+    },
+    {
+      "name": "analyzeImage GIF -> Arabic error",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listAnalyses bad token -> auth error (B3)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listAnalyses other patient sees none (B3)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listChat bad token -> auth error (B3)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "listChat patient empty thread",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "sendChat bad token -> auth error (B3)",
+      "status": "PASS",
+      "extra": ""
+    },
+    {
+      "name": "sendChat AI reply + crisis flag",
+      "status": "SKIP",
+      "extra": "Workers AI unavailable in local dev: Binding AI needs to be run remotely"
+    },
+    {
+      "name": "listChat stores user+specialist rows (per-user thread)",
+      "status": "SKIP",
+      "extra": "depends on sendChat AI"
+    },
+    {
+      "name": "listChat other patient thread is separate (B3)",
+      "status": "SKIP",
+      "extra": "depends on sendChat AI"
+    },
+    {
+      "name": "getTurnCredentials without token setup -> Arabic error (B2 open)",
+      "status": "PASS",
+      "extra": ""
+    }
+  ]
+}

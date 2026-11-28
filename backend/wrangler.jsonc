@@ -1,0 +1,44 @@
+/**
+ * Sakina public backend — wrangler.jsonc
+ *
+ * Bindings:
+ *   DB    — D1 database "sakina-db" (18 tables, same schema as the ts-space)
+ *   BLOBS — R2 bucket "sakina-blobs" (image analyses; NOT public, served via GET /blobs/:key)
+ *   AI    — Workers AI (text + vision, Llama models; no API key needed)
+ *
+ * Secrets (never in this file): TURN_API_TOKEN is set via `wrangler secret put`
+ * only when the Realtime TURN phase is wired; there are no other secrets.
+ *
+ * database_id is filled in by `wrangler d1 create sakina-db` at deploy time.
+ * Local dev (`wrangler dev --local`) works with the placeholder id.
+ */
+{
+  "name": "sakina-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-26",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sakina-db",
+      "database_id": "f6ea0a94-3d42-4f85-bbd9-33e326f94aab",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "BLOBS",
+      "bucket_name": "sakina-blobs"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "ALLOWED_ORIGINS": "capacitor://localhost,https://localhost,http://localhost:8787,http://127.0.0.1:8787"
+  },
+  "limits": {
+    "cpu_ms": 30000
+  }
+}

@@ -1,0 +1,32 @@
+# Build outputs
+build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing keys — NEVER commit
+*.keystore
+*.jks
+*.key
+
+# Dependencies (reinstall with npm)
+node_modules/
+
+# Local build caches
+maven-local/
+.gradle/
+local.properties
+
+# Cloudflare local state
+.wrangler/
+.dev.vars
+.dev.vars.*
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/

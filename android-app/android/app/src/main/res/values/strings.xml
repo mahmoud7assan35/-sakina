@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">سكينة</string>
+    <string name="title_activity_main">سكينة</string>
+    <string name="package_name">app.sakina</string>
+    <string name="custom_url_scheme">app.sakina</string>
+</resources>

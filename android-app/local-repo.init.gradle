@@ -1,0 +1,13 @@
+// Init script: resolve all dependencies from the local Maven repo that was
+// pre-fetched with curl (scripts/fetch-deps.py), because the JVM in this
+// sandbox cannot open TCP connections (egress proxy is unreachable from Java).
+// Use with: gradle -I local-repo.init.gradle --offline assembleRelease
+def localRepo = uri('/home/hatch/workspace/sakina-android/maven-local')
+gradle.beforeProject { project ->
+    project.buildscript.repositories {
+        maven { url = localRepo }
+    }
+    project.repositories {
+        maven { url = localRepo }
+    }
+}
